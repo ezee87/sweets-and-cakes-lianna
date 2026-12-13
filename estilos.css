@@ -1058,3 +1058,8 @@ html.anim .revela { clip-path: inset(100% 0 0 0 round var(--radio)); }
   .cinta-grupo:nth-child(2) { display: none; }
   .sello svg { animation: none; }
 }
+
+/* Pantalla de carga con su marca en texto, como en la cabecera */
+.cargador-marca { display: grid; justify-items: center; line-height: 1; text-align: center; }
+.cargador-marca b { font-family: var(--f-titulos); font-weight: var(--t-peso); font-variation-settings: var(--t-variacion); letter-spacing: -.03em; font-size: clamp(2.6rem, 1.8rem + 3.6vw, 4.6rem); color: var(--primario); }
+.cargador-marca i { font-family: var(--f-acento); font-style: normal; font-size: clamp(1.6rem, 1.1rem + 1.5vw, 2.4rem); color: var(--acento); margin-top: -.05em; }
